@@ -1,0 +1,10 @@
+# YOLO models
+*.pt
+
+# videos
+*.avi
+*.mp4
+
+# output folders
+runs/
+output_videos/
