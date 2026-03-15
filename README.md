@@ -273,3 +273,6 @@ python main.py
 - [Supervision / ByteTrack (Roboflow)](https://github.com/roboflow/supervision)
 - [Roboflow Universe](https://universe.roboflow.com)
 - Dataset : `football-players-detection v1` — exporté le 09/03/2026
+
+Download yolov8x.pt from:
+https://github.com/ultralytics/assets/releases
